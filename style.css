@@ -1,0 +1,22 @@
+body {
+    font-family: Arial;
+    text-align: center;
+    background: linear-gradient(to right, #f7971e, #ffd200);
+    color: black;
+}
+
+.container {
+    margin-top: 80px;
+}
+
+textarea {
+    width: 300px;
+    height: 120px;
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+}
+
+p {
+    font-size: 18px;
+}
